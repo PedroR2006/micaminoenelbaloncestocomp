@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     Mi Camino en el Baloncesto - Página de Inicio (index.html)
+     Autor: Mi Camino en el Baloncesto
+     Fecha: 2026
+     Descripción: Página principal del sitio web. Presenta
+                  el hero section con llamado a la acción
+                  y una sección de destacados en tres columnas.
+     ============================================================ -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi Camino en el Baloncesto - Información, motivación y consejos para jugadores que quieren mejorar su juego.">
+  <meta name="author" content="Mi Camino en el Baloncesto">
+  <title>Inicio | Mi Camino en el Baloncesto</title>
+  <!-- Hoja de estilos principal (archivo separado) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header>
+    <!-- Logo y nombre del sitio -->
+    <div class="header-logo">
+      <img src="images/logo.jpg" alt="Logo Mi Camino en el Baloncesto">
+      <h1>Mi Camino en el Baloncesto</h1>
+    </div>
+
+    <!-- Botón hamburguesa para móviles -->
+    <button id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false"
+            style="display:none; background:none; border:none; color:white; font-size:28px; cursor:pointer;">
+      ☰
+    </button>
+
+    <!-- Menú de navegación principal -->
+    <nav id="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="pages/about.html">Sobre el sitio</a></li>
+        <li><a href="pages/services.html">Contenido</a></li>
+        <li><a href="pages/contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- SECCIÓN HERO: dos columnas (texto + imagen) -->
+    <section class="hero" aria-label="Sección de bienvenida">
+
+      <!-- Columna izquierda: texto y llamado a la acción -->
+      <div class="hero-left">
+        <span class="tag"> Mejora tu juego</span>
+        <h2>BALONCESTO</h2>
+        <p>
+          Bienvenido al sitio más dedicado al baloncesto. Aquí encontrarás
+          entrenamientos, consejos y motivación para llevar tu juego al
+          siguiente nivel, sin importar tu posición ni tu nivel actual.
+        </p>
+        <!-- Botones de llamado a la acción -->
+        <div class="btn-group">
+          <a href="pages/services.html" class="btn">Ver Contenido</a>
+          <a href="pages/about.html" class="btn btn-outline">Sobre el sitio</a>
+        </div>
+        <p style="margin-top: 24px; font-size: 15px; color: #888; font-style: italic;">
+          "Donde se entrena bien, se logra."
+        </p>
+      </div>
+
+      <!-- Columna derecha: imagen principal -->
+      <div class="hero-right">
+        <img src="images/lebron.jpg" alt="Jugador de baloncesto entrenando">
+        <!-- Insignia de estadística decorativa -->
+        <div class="stats-badge">
+          #1
+          <span>Tu mejor versión</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN DESTACADOS: tres columnas -->
+    <section class="highlights" aria-label="Secciones destacadas">
+      <div class="highlights-inner">
+        <h2>¿Qué encontrarás aquí?</h2>
+
+        <!-- Grid de tres columnas -->
+        <div class="grid-3">
+
+          <!-- Tarjeta 1 -->
+          <article class="card">
+            
+            <h3>Entrenamientos</h3>
+            <p>
+              Rutinas y ejercicios para mejorar tu dribleo, tiro, pases y
+              movimiento en la cancha. Para todos los niveles.
+            </p>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="card">
+            <h3>Motivación</h3>
+            <p>
+              Mensajes, historias y consejos para mantener una mentalidad
+              ganadora incluso cuando el proceso es difícil.
+            </p>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="card">
+            <h3>Progreso</h3>
+            <p>
+              Recomendaciones sobre disciplina, constancia y preparación
+              física para crecer dentro del baloncesto.
+            </p>
+          </article>
+
+        </div><!-- fin grid-3 -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer>
+    <p>&copy; <span class="current-year">2026</span> Mi Camino en el Baloncesto. Todos los derechos reservados.</p>
+    <p>
+      <a href="pages/contact.html">Contáctanos</a> |
+      <a href="pages/about.html">Sobre el sitio</a>
+    </p>
+  </footer>
+
+  <!-- Script de JavaScript (archivo separado) -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

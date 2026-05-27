@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce el propósito de Mi Camino en el Baloncesto y la historia detrás del sitio.">
+  <meta name="author" content="Mi Camino en el Baloncesto">
+  <title>Sobre el Sitio | Mi Camino en el Baloncesto</title>
+  <!-- Hoja de estilos principal (ruta relativa desde /pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header>
+    <!-- Logo y nombre del sitio -->
+    <div class="header-logo">
+      <img src="../images/logo.jpg" alt="Logo Mi Camino en el Baloncesto">
+      <h1>Mi Camino en el Baloncesto</h1>
+    </div>
+
+    <!-- Botón para móviles -->
+    <button id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false"
+            style="display:none; background:none; border:none; color:white; font-size:28px; cursor:pointer;">
+      ☰
+    </button>
+
+    <!-- Menú de navegación principal -->
+    <nav id="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre el sitio</a></li>
+        <li><a href="services.html">Contenido</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- SECCIÓN DE ABOUT -->
+    <section class="about-hero" aria-label="Encabezado sobre el sitio">
+      <h2>Sobre el Sitio</h2>
+      <p>Conoce el propósito de Mi Camino en el Baloncesto y por qué fue creado para ti.</p>
+    </section>
+
+    <!-- SECCIÓN EN DOS COLUMNAS: texto + imágenes -->
+    <section class="about-content" aria-label="Información sobre el sitio">
+
+      <!-- Columna izquierda: texto informativo -->
+      <div class="about-text">
+        <h3>¿Quiénes somos?</h3>
+        <p>
+          Mi Camino en el Baloncesto fue creado con el propósito de motivar y
+          orientar a jugadores que desean mejorar su rendimiento dentro y fuera
+          de la cancha. Este sitio comparte ideas, consejos y recursos para
+          ayudar a cada atleta a seguir creciendo.
+        </p>
+
+        <h3 style="margin-top: 24px;">¿Qué puedes encontrar aquí?</h3>
+        <p>
+          En esta página encontrarás información sobre entrenamiento, disciplina,
+          motivación y desarrollo deportivo. También podrás conocer más sobre la
+          importancia de la constancia, el trabajo en equipo y la preparación física.
+        </p>
+        <p>
+          Nuestro objetivo es apoyar a jugadores que quieren alcanzar su mejor
+          versión en el baloncesto, sin importar su posición o nivel actual.
+        </p>
+
+        <!-- Botón de llamado a la acción -->
+        <a href="services.html" class="btn" style="margin-top: 16px;">Ver el Contenido</a>
+      </div>
+
+      <!-- Columna derecha: cuadrícula de imágenes -->
+      <div class="about-images-grid">
+        <img src="../images/lebron.jpg" alt="LeBron James entrenando en la cancha">
+        <img src="../images/kobe.jpg" alt="Kobe Bryant jugando baloncesto">
+        <img src="../images/lebron.jpg" alt="Jugador practicando tiro libre"
+             style="filter: brightness(0.7) sepia(0.3);">
+        <img src="../images/kobe.jpg" alt="Atleta demostrando habilidades"
+             style="filter: brightness(0.7) hue-rotate(15deg);">
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN EN DOS COLUMNAS: jugadores de inspiración -->
+    <section class="players-section" aria-label="Jugadores de inspiración">
+      <h2>Jugadores de Inspiración</h2>
+
+      <!-- Dos columnas -->
+      <div class="grid-2" style="max-width:1200px; margin:0 auto;">
+
+        <!-- Jugador 1 -->
+        <article class="player-card">
+          <img src="../images/kobe.jpg" alt="Kobe Bryant, leyenda del baloncesto">
+          <div class="player-card-info">
+            <h3>Kobe Bryant</h3>
+            <p style="color: #ff6600; font-size: 13px; margin-bottom: 8px;">Los Angeles Lakers · #24</p>
+            <p>
+              La Mamba Mentality. Kobe demostró que con disciplina extrema
+              y trabajo constante se puede alcanzar la grandeza.
+            </p>
+          </div>
+        </article>
+
+        <!-- Jugador 2 -->
+        <article class="player-card">
+          <img src="../images/lebron.jpg" alt="LeBron James, jugador activo de la NBA">
+          <div class="player-card-info">
+            <h3>LeBron James</h3>
+            <p style="color: #ff6600; font-size: 13px; margin-bottom: 8px;">NBA · #6 / #23</p>
+            <p>
+              El Rey. LeBron combina talento natural con preparación física
+              y mental de élite para mantenerse en la cima por décadas.
+            </p>
+          </div>
+        </article>
+
+  
+
+      </div><!-- fin grid-2 -->
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer>
+    <p>&copy; <span class="current-year">2026</span> Mi Camino en el Baloncesto. Todos los derechos reservados.</p>
+    <p>
+      <a href="contact.html">Contáctanos</a> |
+      <a href="../index.html">Inicio</a>
+    </p>
+  </footer>
+
+  <!-- Script de JavaScript -->
+  <script src="../js/main.js"></script>
+
+</body>
+</html>

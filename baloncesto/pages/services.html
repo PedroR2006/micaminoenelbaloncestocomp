@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     Mi Camino en el Baloncesto - Contenido (services.html)
+     Autor: Mi Camino en el Baloncesto
+     Fecha: 2026
+     Descripción: Página de contenido del sitio. Presenta en
+                  tres columnas los temas disponibles y una
+                  sección multimedia con video de YouTube.
+     ============================================================ -->
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contenido de entrenamiento, motivación y consejos de baloncesto en Mi Camino en el Baloncesto.">
+  <meta name="author" content="Mi Camino en el Baloncesto">
+  <title>Contenido | Mi Camino en el Baloncesto</title>
+  <!-- Hoja de estilos principal (ruta relativa desde /pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header>
+    <!-- Logo y nombre del sitio -->
+    <div class="header-logo">
+      <img src="../images/logo.jpg" alt="Logo Mi Camino en el Baloncesto">
+      <h1>Mi Camino en el Baloncesto</h1>
+    </div>
+
+    <!-- Botón hamburguesa para móviles -->
+    <button id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false"
+      style="display:none; background:none; border:none; color:white; font-size:28px; cursor:pointer;">
+      ☰
+    </button>
+
+    <!-- Menú de navegación principal -->
+    <nav id="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre el sitio</a></li>
+        <li><a href="services.html">Contenido</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- SECCIÓN HERO DE CONTENIDO -->
+    <section class="content-hero" aria-label="Encabezado de contenido">
+      <h2>Contenido del Sitio</h2>
+      <p>Todo lo que necesitas para mejorar tu baloncesto en un solo lugar.</p>
+    </section>
+
+    <!-- SECCIÓN EN TRES COLUMNAS: categorías de contenido -->
+    <section aria-label="Categorías de contenido">
+      <div class="content-grid">
+
+        <!-- Tarjeta 1: Entrenamientos -->
+        <article class="content-card">
+          <h3>Entrenamientos Básicos</h3>
+          <p>
+            Ejercicios para mejorar el dribleo, el tiro, los pases y el
+            movimiento en la cancha. Estos fundamentos son esenciales para
+            cualquier jugador que quiera progresar en el deporte.
+          </p>
+        </article>
+
+        <!-- Tarjeta 2: Motivación -->
+        <article class="content-card">
+          
+          <h3>Motivación Deportiva</h3>
+          <p>
+            Mensajes y consejos para mantener una mentalidad positiva y
+            seguir trabajando aunque el proceso sea difícil. La mente
+            es tan importante como el cuerpo en el baloncesto.
+          </p>
+        </article>
+
+        <!-- Tarjeta 3: Consejos para progresar -->
+        <article class="content-card">
+       
+          <h3>Consejos para Progresar</h3>
+          <p>
+            Recomendaciones sobre disciplina, constancia, trabajo en
+            equipo y preparación física para crecer dentro del baloncesto
+            y alcanzar tu mejor versión como atleta.
+          </p>
+        </article>
+
+        <!-- Tarjeta 4: Posiciones -->
+        <article class="content-card">
+        
+          <h3>Posiciones en la Cancha</h3>
+          <p>
+            Aprende sobre las cinco posiciones del baloncesto: base, escolta,
+            alero, ala-pívot y pívot. Conoce los roles, responsabilidades
+            y habilidades de cada una.
+          </p>
+        </article>
+
+        <!-- Tarjeta 5: Nutrición -->
+        <article class="content-card">
+          
+          <h3>Nutrición del Atleta</h3>
+          <p>
+            La alimentación correcta es parte del entrenamiento. Descubre
+            qué comer antes, durante y después de los entrenamientos para
+            rendir al máximo en la cancha.
+          </p>
+        </article>
+
+        <!-- Tarjeta 6: Mentalidad -->
+        <article class="content-card">
+         
+          <h3>Mentalidad Ganadora</h3>
+          <p>
+            Aprende de las mentes más brillantes del baloncesto. La Mamba
+            Mentality, el liderazgo de LeBron, y otros principios que
+            separan a los buenos de los grandes.
+          </p>
+        </article>
+
+      </div><!-- fin content-grid -->
+    </section>
+  <!-- ===================== SECCIÓN SET PLAYS =====================
+     Jugadas de baloncesto con videos de YouTube por jugada.
+     Usa JavaScript para mostrar/ocultar cada sección.
+============================================================ -->
+<section class="setplays-section" aria-label="Set Plays">
+  <div class="setplays-inner">
+    <p class="setplays-tag"> Aprende las Jugadas</p>
+    <h2>Set Plays</h2>
+    <p class="setplays-desc">
+      Las set plays son jugadas diseñadas que los equipos practican
+      para crear buenas oportunidades de anotación. Haz clic en
+      cada jugada para aprender cómo funciona.
+    </p>
+
+    <!-- Botones de jugadas -->
+    <div class="setplays-btns">
+      <button class="sp-btn sp-btn-active" onclick="mostrarJugada('pick-roll')">Pick and Roll</button>
+      <button class="sp-btn" onclick="mostrarJugada('horns')">Horns</button>
+      <button class="sp-btn" onclick="mostrarJugada('motion')">Motion Offense</button>
+      <button class="sp-btn" onclick="mostrarJugada('iso')">Isolación</button>
+    </div>
+
+    <!-- Videos de cada jugada -->
+    <div class="setplays-diagram-wrap">
+
+      <div class="sp-diagram active" id="play-pick-roll">
+        <h3>Pick and Roll</h3>
+        <p class="sp-desc-play">
+          El base lleva el balón hacia un bloqueador. El screener
+          pone una pantalla al defensor del base y luego corta hacia
+          el aro. El base puede penetrar o pasar al screener abierto.
+        </p>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/ffjo8ReDzhA"
+            title="Pick and Roll - Jugada de baloncesto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="sp-diagram" id="play-horns">
+        <h3>Horns</h3>
+        <p class="sp-desc-play">
+          Dos jugadores altos se ubican en los elbows de la línea
+          de tiro libre. El base pasa a uno y puede cortar al aro
+          o recibir de vuelta. Crea muchas opciones de ataque.
+        </p>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/uKd8JVvtFkE"
+            title="Horns - Jugada de baloncesto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="sp-diagram" id="play-motion">
+        <h3>Motion Offense</h3>
+        <p class="sp-desc-play">
+          Sistema fluido donde todos los jugadores se mueven
+          constantemente. Se basan en cortar, poner pantallas y
+          espaciar bien la cancha para crear tiros abiertos.
+        </p>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/R2MiI4De5oo"
+            title="Motion Offense - Jugada de baloncesto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="sp-diagram" id="play-iso">
+        <h3>Isolación (ISO)</h3>
+        <p class="sp-desc-play">
+          Los compañeros se abren a las esquinas para dar espacio.
+          El mejor jugador enfrenta a su defensor en mano a mano
+          para crear su propio tiro o penetrar al aro.
+        </p>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/91iF9UPJA0k"
+            title="Isolación ISO - Jugada de baloncesto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- SECCIÓN CON IMAGEN: jugador inspiracional -->
+    <section
+      style="max-width:1200px; margin: 60px auto; padding: 0 40px; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+
+      <!-- Imagen -->
+      <div>
+        <img src="../images/kobe.jpg" alt="Kobe Bryant, la Mamba Mentality"
+          style="width:100%; border-radius:10px; border:2px solid rgba(255,102,0,0.3); box-shadow: 0 8px 30px rgba(255,102,0,0.2);">
+      </div>
+
+      <!-- Texto de cita motivacional -->
+      <div>
+        <p
+          style="color:#ff6600; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:16px; font-weight:600;">
+           Inspiración
+        </p>
+        <h2
+          style="font-family:'Impact',sans-serif; font-size:40px; color:white; text-transform:uppercase; line-height:1.1; margin-bottom:20px;">
+          La Mamba Mentality
+        </h2>
+        <p style="color:#999; line-height:1.8; margin-bottom:16px;">
+          Kobe Bryant dedicó su vida a dominar el baloncesto. Su filosofía era simple:
+          trabaja más duro que cualquiera, aprende de cada derrota y nunca te conformes
+          con menos de tu máximo potencial.
+        </p>
+        <p style="color:#ff6600; font-style:italic; font-size:18px; border-left:3px solid #ff6600; padding-left:16px;">
+          "El dolor es temporal. El orgullo de haber dado todo es para siempre."
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer>
+    <p>&copy; <span class="current-year">2026</span> Mi Camino en el Baloncesto. Todos los derechos reservados.</p>
+    <p>
+      <a href="contact.html">Contáctanos</a> |
+      <a href="../index.html">Inicio</a>
+    </p>
+  </footer>
+
+  <!-- Script de JavaScript (archivo separado) -->
+  <script src="../js/main.js"></script>
+
+</body>
+
+</html>

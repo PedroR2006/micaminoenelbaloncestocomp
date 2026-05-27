@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contáctanos en Mi Camino en el Baloncesto. Estamos aquí para ayudarte.">
+  <meta name="author" content="Mi Camino en el Baloncesto">
+  <title>Contacto | Mi Camino en el Baloncesto</title>
+  <!-- Hoja de estilos principal !-->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header>
+    <!-- Logo y nombre del sitio -->
+    <div class="header-logo">
+      <img src="../images/logo.jpg" alt="Logo Mi Camino en el Baloncesto">
+      <h1>Mi Camino en el Baloncesto</h1>
+    </div>
+
+    <!-- Botón hamburguesa para móviles -->
+    <button id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false"
+            style="display:none; background:none; border:none; color:white; font-size:28px; cursor:pointer;">
+      ☰
+    </button>
+
+    <!-- Menú de navegación principal -->
+    <nav id="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="about.html">Sobre el sitio</a></li>
+        <li><a href="services.html">Contenido</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- SECCIÓN HERO DE CONTACTO -->
+    <section class="content-hero" aria-label="Encabezado de contacto">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes preguntas o sugerencias? Estamos aquí para escucharte.</p>
+    </section>
+
+    <!-- SECCIÓN EN DOS COLUMNAS: info de contacto + formulario -->
+    <section class="contact-section" aria-label="Información de contacto y formulario">
+
+      <!-- Columna izquierda: información de contacto -->
+      <div class="contact-info">
+        <h2>¡Hablemos!</h2>
+        <p>
+          Si tienes preguntas sobre el contenido del sitio, sugerencias para
+          mejorar o simplemente quieres compartir tu experiencia en el baloncesto,
+          no dudes en escribirnos.
+        </p>
+
+        <!-- Detalles de contacto con íconos -->
+        <div class="contact-detail">
+          <div>
+            <strong style="display:block; color:white;">Correo electrónico</strong>
+            <span>micamino@baloncesto.com</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div>
+            <strong style="display:block; color:white;">Teléfono</strong>
+            <span>(787) 555-1234</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div>
+            <strong style="display:block; color:white;">Ubicación</strong>
+            <span>Ponce, Puerto Rico</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div>
+            <strong style="display:block; color:white;">Horario de respuesta</strong>
+            <span>Lunes a Viernes, 9am – 5pm AST</span>
+          </div>
+        </div>
+
+        <!-- Imagen decorativa -->
+        <img src="../images/lebron.jpg" alt="Jugador de baloncesto"
+             style="width:100%; border-radius:10px; margin-top:24px;
+                    border:2px solid rgba(255,102,0,0.2); object-fit:cover; height:200px;">
+      </div>
+
+      <!-- Columna derecha: formulario de contacto validado con JS -->
+      <div class="contact-form">
+        <h3>Envíanos un mensaje</h3>
+
+        <!-- Formulario con ID para que JS lo identifique -->
+        <form id="contact-form" novalidate>
+
+          <!-- Campo: Nombre -->
+          <div class="form-group">
+            <label for="name">Nombre completo *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Ej: Juan García"
+              autocomplete="name"
+              required>
+          </div>
+
+          <!-- Campo: Correo electrónico -->
+          <div class="form-group">
+            <label for="email">Correo electrónico *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Ej: juan@correo.com"
+              autocomplete="email"
+              required>
+          </div>
+
+          <!-- Campo: Asunto (lista desplegable) -->
+          <div class="form-group">
+            <label for="subject">Asunto *</label>
+            <select id="subject" name="subject" required>
+              <option value="">-- Selecciona un asunto --</option>
+              <option value="consulta">Consulta general</option>
+              <option value="entrenamiento">Preguntas sobre entrenamiento</option>
+              <option value="sugerencia">Sugerencia para el sitio</option>
+              <option value="colaboracion">Propuesta de colaboración</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <!-- Campo: Mensaje -->
+          <div class="form-group">
+            <label for="message">Mensaje *</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Escribe tu mensaje aquí (mínimo 10 caracteres)..."
+              required></textarea>
+          </div>
+
+          <!-- Botón de envío -->
+          <button type="submit" class="btn" style="width:100%; margin-top:8px;">
+            Enviar Mensaje ✉️
+          </button>
+
+        </form>
+
+        <!-- Mensaje de éxito (oculto por defecto, se muestra con JS) -->
+        <div id="form-success" role="alert">
+           ¡Mensaje enviado con éxito! Te responderemos pronto.
+        </div>
+
+      </div><!-- fin contact-form -->
+
+    </section><!-- fin contact-section -->
+
+    <!-- SECCIÓN: Mapa / información adicional en tres columnas -->
+    <section style="background-color:#141414; padding:60px 40px; margin-top:60px;">
+      <div style="max-width:1200px; margin:0 auto;">
+        <h2 style="font-family:'Impact',sans-serif; color:#ff6600; text-align:center;
+                   text-transform:uppercase; letter-spacing:3px; margin-bottom:40px;">
+          ¿Por qué contactarnos?
+        </h2>
+
+        <!-- Grid de tres columnas -->
+        <div class="grid-3">
+
+          <article class="card" style="text-align:center;">
+           
+            <h3>Respuesta Rápida</h3>
+            <p>Respondemos todos los mensajes dentro de 24 horas en días hábiles.</p>
+          </article>
+
+          <article class="card" style="text-align:center;">
+            <p style="font-size:36px; margin-bottom:12px;">🎯</p>
+            <h3>Ayuda Personalizada</h3>
+            <p>Cada consulta recibe atención específica según tus necesidades como atleta.</p>
+          </article>
+
+          <article class="card" style="text-align:center;">
+            <h3>Comunidad</h3>
+            <p>Juntos construimos una comunidad de jugadores comprometidos con mejorar.</p>
+          </article>
+
+        </div><!-- fin grid-3 -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer>
+    <p>&copy; <span class="current-year">2026</span> Mi Camino en el Baloncesto. Todos los derechos reservados.</p>
+    <p>
+      <a href="../index.html">Inicio</a> |
+      <a href="about.html">Sobre el sitio</a>
+    </p>
+  </footer>
+
+  <!-- Script de JavaScript (archivo separado) -->
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
